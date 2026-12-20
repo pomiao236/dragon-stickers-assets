@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "r2-7232a4",
+  "revision": "r3-a4adb5",
   "stickers": [
     {
       "name": "抱抱",
@@ -61,6 +61,16 @@
       "name": "大笑",
       "scene": "听到好笑的梗、哈哈哈哈、笑到捂肚子或 🤣。不拿对方的挫折开玩笑。",
       "file": "laugh.png"
+    },
+    {
+      "name": "思考",
+      "scene": "托腮思考、若有所思、🤔，认真解题时不主动发图。",
+      "file": "think.png"
+    },
+    {
+      "name": "哭哭",
+      "scene": "呜呜、夸张大哭、😭，真实痛苦时先倾听。",
+      "file": "cry.png"
     }
   ]
 }
