@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "r3-a4adb5",
+  "revision": "r4-033cc4",
   "stickers": [
     {
       "name": "抱抱",
@@ -71,6 +71,11 @@
       "name": "哭哭",
       "scene": "呜呜、夸张大哭、😭，真实痛苦时先倾听。",
       "file": "cry.png"
+    },
+    {
+      "name": "流口水",
+      "scene": "单纯流口水、放空发呆或 🤤，不限定食物场景。",
+      "file": "drool.png"
     }
   ]
 }
