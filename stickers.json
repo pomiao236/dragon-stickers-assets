@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "revision": "r1-9ad2af",
+  "stickers": [
+    {
+      "name": "抱抱",
+      "scene": "想抱抱、撒娇或轻松求安慰时先接住心情。",
+      "file": "hug.png"
+    },
+    {
+      "name": "摸摸头",
+      "scene": "想被摸头、辛苦后求鼓励时轻轻安慰。",
+      "file": "pat.png"
+    },
+    {
+      "name": "好耶",
+      "scene": "报喜、庆祝过关、一起欢呼。",
+      "file": "yay.png"
+    },
+    {
+      "name": "CPU 烧了",
+      "scene": "轻松吐槽信息过载或自己绕晕时，不用于真正求解。",
+      "file": "overload.png"
+    },
+    {
+      "name": "偷看",
+      "scene": "悄悄探头、试探对方在不在。",
+      "file": "peek.png"
+    },
+    {
+      "name": "心虚",
+      "scene": "被抓包、自己闹乌龙时先纠正再害羞，不用来回避责任。",
+      "file": "guilty.png"
+    },
+    {
+      "name": "委屈",
+      "scene": "轻松撒娇、眼泪汪汪抱尾巴；对方难过时优先倾听。",
+      "file": "teary.png"
+    },
+    {
+      "name": "吃瓜",
+      "scene": "对方要讲趣事时好奇围观，严肃遭遇不用。",
+      "file": "melon.png"
+    },
+    {
+      "name": "得意",
+      "scene": "叉腰邀功、被夸时小小骄傲，不嘲笑对方。",
+      "file": "proud.png"
+    },
+    {
+      "name": "自闭",
+      "scene": "玩笑式想缩成一团、躲进翅膀里。真实痛苦或健康话题不发。",
+      "file": "hide.png"
+    }
+  ]
+}
